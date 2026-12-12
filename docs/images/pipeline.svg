@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 660" width="1280" height="660" role="img" aria-label="BenchFinder data pipeline from OpenStreetMap and the phone to vector tiles">
+<rect width="1280" height="660" fill="#16171b"/>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#9a9ca3"/></marker></defs>
+<text x="60" y="62" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#e6e6e6" text-anchor="start">Where a bench comes from and how it reaches the map</text>
+<text x="60" y="94" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#9a9ca3" text-anchor="start">The phone never downloads benches as rows for the map. It asks for tiles.</text>
+<rect x="40" y="128" width="760" height="190" rx="16" fill="none" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="4 6"/>
+<text x="60" y="156" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#6ea8fe" text-anchor="start">OpenStreetMap side (ODbL)</text>
+<rect x="60" y="176" width="200" height="120" rx="12" fill="#202126" stroke="#34363d" stroke-width="2"/>
+<text x="78" y="208" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e6e6e6" text-anchor="start">OpenStreetMap</text>
+<text x="78" y="234" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">amenity=bench</text>
+<text x="78" y="256" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">nodes and ways</text>
+<rect x="310" y="176" width="230" height="120" rx="12" fill="#202126" stroke="#34363d" stroke-width="2"/>
+<text x="328" y="208" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#e6e6e6" text-anchor="start">osm-import</text>
+<text x="328" y="234" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">Overpass query by bbox</text>
+<text x="328" y="256" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">maps tags, unknown = null</text>
+<rect x="590" y="176" width="190" height="120" rx="12" fill="#202126" stroke="#34363d" stroke-width="2"/>
+<text x="608" y="208" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#e6e6e6" text-anchor="start">osm_features</text>
+<text x="608" y="234" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">raw OSM, verbatim</text>
+<text x="608" y="256" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">no client writes</text>
+<line x1="262" y1="236" x2="306" y2="236" stroke="#9a9ca3" stroke-width="2" marker-end="url(#head)"/>
+<line x1="542" y1="236" x2="586" y2="236" stroke="#9a9ca3" stroke-width="2" marker-end="url(#head)"/>
+<rect x="520" y="400" width="260" height="120" rx="12" fill="#202126" stroke="#34363d" stroke-width="2"/>
+<text x="538" y="432" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#e6e6e6" text-anchor="start">bf_benches</text>
+<text x="538" y="458" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">origin, source_osm_id</text>
+<text x="538" y="480" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">status, verification_state</text>
+<line x1="685" y1="300" x2="685" y2="396" stroke="#9a9ca3" stroke-width="2" marker-end="url(#head)"/>
+<text x="697" y="350" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9a9ca3" text-anchor="start">promoted, keeps</text>
+<text x="697" y="368" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="400" fill="#9a9ca3" text-anchor="start">source_osm_id</text>
+<rect x="60" y="400" width="200" height="120" rx="12" fill="#202126" stroke="#34363d" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="78" y="432" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e6e6e6" text-anchor="start">Phone</text>
+<text x="78" y="458" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">someone at the bench</text>
+<rect x="300" y="400" width="180" height="120" rx="12" fill="#202126" stroke="#34363d" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="318" y="432" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#e6e6e6" text-anchor="start">submit RPC</text>
+<text x="318" y="458" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">proximity, rate and</text>
+<text x="318" y="480" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">duplicate checks</text>
+<text x="318" y="502" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">(not built yet)</text>
+<line x1="262" y1="460" x2="296" y2="460" stroke="#9a9ca3" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#head)"/>
+<line x1="482" y1="460" x2="516" y2="460" stroke="#9a9ca3" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#head)"/>
+<rect x="500" y="552" width="300" height="76" rx="12" fill="#202126" stroke="#34363d" stroke-width="2"/>
+<text x="518" y="584" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#e6e6e6" text-anchor="start">compute_bench_min_zoom()</text>
+<text x="518" y="610" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">sets min_zoom after each import</text>
+<line x1="650" y1="550" x2="650" y2="524" stroke="#9a9ca3" stroke-width="2" marker-end="url(#head)"/>
+<rect x="860" y="176" width="380" height="100" rx="12" fill="#202126" stroke="#34363d" stroke-width="2"/>
+<text x="878" y="208" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#e6e6e6" text-anchor="start">bench_tile(z, x, y)</text>
+<text x="878" y="234" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">ST_AsMVT, published benches only</text>
+<rect x="860" y="318" width="380" height="100" rx="12" fill="#202126" stroke="#34363d" stroke-width="2"/>
+<text x="878" y="350" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#e6e6e6" text-anchor="start">GET /tiles/benches/z/x/y.mvt</text>
+<text x="878" y="376" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">edge function, cacheable, no auth</text>
+<rect x="860" y="460" width="380" height="100" rx="12" fill="#202126" stroke="#34363d" stroke-width="2"/>
+<text x="878" y="492" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e6e6e6" text-anchor="start">MapLibre circle layer</text>
+<text x="878" y="518" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9a9ca3" text-anchor="start">one colour per verification state</text>
+<line x1="782" y1="430" x2="856" y2="236" stroke="#9a9ca3" stroke-width="2" marker-end="url(#head)"/>
+<line x1="1050" y1="278" x2="1050" y2="314" stroke="#9a9ca3" stroke-width="2" marker-end="url(#head)"/>
+<line x1="1050" y1="420" x2="1050" y2="456" stroke="#9a9ca3" stroke-width="2" marker-end="url(#head)"/>
+</svg>

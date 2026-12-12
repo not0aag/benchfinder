@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="BenchFinder: find a good place to sit">
+<rect width="1280" height="360" fill="#16171b"/>
+<defs><radialGradient id="glow" cx="0.78" cy="0.45" r="0.55"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.16"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="360" fill="url(#glow)"/>
+<path d="M600 0V360M720 0V360M840 0V360M960 0V360M1080 0V360M1200 0V360M600 0H1280M600 120H1280M600 240H1280M600 360H1280" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+<path d="M600 250 C760 230 860 150 1040 140 S1220 90 1280 80" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6" stroke-linecap="round"/>
+<path d="M700 360 C730 280 780 200 820 120 S880 20 900 0" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6" stroke-linecap="round"/>
+<path d="M960 360 C980 290 1020 230 1100 200 S1230 170 1280 175" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6" stroke-linecap="round"/>
+<path d="M600 90 C700 100 800 80 900 95 S1100 130 1280 120" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6" stroke-linecap="round"/>
+<circle cx="736.1" cy="43.3" r="8.097086117137223" fill="#ef4444" stroke="#ffffff" stroke-width="2.429125835141167"/>
+<circle cx="1001.2" cy="150.5" r="6.719775557750836" fill="#f59e0b" stroke="#ffffff" stroke-width="2.015932667325251"/>
+<circle cx="1017.7" cy="251.7" r="6.467845091829076" fill="#f59e0b" stroke="#ffffff" stroke-width="1.940353527548723"/>
+<circle cx="1127.3" cy="185.7" r="7.103875780245289" fill="#f59e0b" stroke="#ffffff" stroke-width="2.1311627340735866"/>
+<circle cx="882.5" cy="190.8" r="8.933838313445449" fill="#f59e0b" stroke="#ffffff" stroke-width="2.6801514940336344"/>
+<circle cx="858.7" cy="297.9" r="6.430972158210352" fill="#f59e0b" stroke="#ffffff" stroke-width="1.9292916474631054"/>
+<circle cx="810.4" cy="114.8" r="8.285621085204184" fill="#f59e0b" stroke="#ffffff" stroke-width="2.485686325561255"/>
+<circle cx="768.7" cy="308.8" r="7.86487450171262" fill="#3b82f6" stroke="#ffffff" stroke-width="2.359462350513786"/>
+<circle cx="1083.6" cy="325.4" r="8.76361458026804" fill="#3b82f6" stroke="#ffffff" stroke-width="2.629084374080412"/>
+<circle cx="1160.4" cy="36.5" r="7.070943042403087" fill="#f59e0b" stroke="#ffffff" stroke-width="2.121282912720926"/>
+<circle cx="951.2" cy="30.3" r="8.304047567071393" fill="#f59e0b" stroke="#ffffff" stroke-width="2.491214270121418"/>
+<circle cx="921.9" cy="157.1" r="8.838663512142375" fill="#f59e0b" stroke="#ffffff" stroke-width="2.6515990536427125"/>
+<circle cx="1095.7" cy="238.7" r="7.069003569893539" fill="#f59e0b" stroke="#ffffff" stroke-width="2.1207010709680616"/>
+<circle cx="802.2" cy="65.6" r="6.9672808879986405" fill="#15803d" stroke="#ffffff" stroke-width="2.090184266399592"/>
+<circle cx="829" cy="221.2" r="6.130894002271816" fill="#f59e0b" stroke="#ffffff" stroke-width="1.8392682006815448"/>
+<circle cx="790.9" cy="189.3" r="8.6731947271619" fill="#3b82f6" stroke="#ffffff" stroke-width="2.6019584181485698"/>
+<circle cx="1229.5" cy="285.4" r="8.891612380044535" fill="#3b82f6" stroke="#ffffff" stroke-width="2.6674837140133603"/>
+<circle cx="1233.1" cy="195.2" r="6.017099825665355" fill="#22c55e" stroke="#ffffff" stroke-width="1.8051299476996063"/>
+<circle cx="1122.8" cy="328.8" r="8.469478459563106" fill="#3b82f6" stroke="#ffffff" stroke-width="2.540843537868932"/>
+<circle cx="953.6" cy="224.4" r="7.65509012597613" fill="#22c55e" stroke="#ffffff" stroke-width="2.296527037792839"/>
+<circle cx="892.4" cy="97.9" r="6.072218419751152" fill="#f59e0b" stroke="#ffffff" stroke-width="1.8216655259253456"/>
+<circle cx="1057.9" cy="28.5" r="7.784689909312874" fill="#3b82f6" stroke="#ffffff" stroke-width="2.3354069727938622"/>
+<circle cx="874.6" cy="331.7" r="8.414752322947606" fill="#3b82f6" stroke="#ffffff" stroke-width="2.5244256968842818"/>
+<circle cx="1054.7" cy="283" r="8.982595860259607" fill="#f59e0b" stroke="#ffffff" stroke-width="2.694778758077882"/>
+<circle cx="993.6" cy="200.9" r="7.188498831354082" fill="#f59e0b" stroke="#ffffff" stroke-width="2.1565496494062244"/>
+<circle cx="1178" cy="253.6" r="8.970728692598641" fill="#3b82f6" stroke="#ffffff" stroke-width="2.691218607779592"/>
+<circle cx="1143.8" cy="290.4" r="7.664687938755378" fill="#f59e0b" stroke="#ffffff" stroke-width="2.2994063816266133"/>
+<circle cx="958.3" cy="173" r="6.00963310408406" fill="#f59e0b" stroke="#ffffff" stroke-width="1.8028899312252178"/>
+<circle cx="820" cy="31.5" r="8.628915212117136" fill="#f59e0b" stroke="#ffffff" stroke-width="2.5886745636351405"/>
+<circle cx="1241.1" cy="42.8" r="7.2151122379582375" fill="#f59e0b" stroke="#ffffff" stroke-width="2.164533671387471"/>
+<circle cx="1141.6" cy="245.7" r="7.589969480177388" fill="#22c55e" stroke="#ffffff" stroke-width="2.2769908440532163"/>
+<circle cx="1145.1" cy="152.6" r="6.8779384817462415" fill="#3b82f6" stroke="#ffffff" stroke-width="2.0633815445238723"/>
+<circle cx="771.6" cy="102.7" r="8.482122928602621" fill="#22c55e" stroke="#ffffff" stroke-width="2.544636878580786"/>
+<circle cx="915.6" cy="311.1" r="7.084230824606493" fill="#f59e0b" stroke="#ffffff" stroke-width="2.1252692473819477"/>
+<circle cx="978" cy="283.1" r="8.923698927741498" fill="#f59e0b" stroke="#ffffff" stroke-width="2.677109678322449"/>
+<circle cx="1027.6" cy="331.6" r="7.486908126622438" fill="#15803d" stroke="#ffffff" stroke-width="2.2460724379867316"/>
+<circle cx="1071.8" cy="74.7" r="7.1724081945139915" fill="#3b82f6" stroke="#ffffff" stroke-width="2.151722458354197"/>
+<circle cx="929.6" cy="116.2" r="8.05038308026269" fill="#f59e0b" stroke="#ffffff" stroke-width="2.4151149240788072"/>
+<circle cx="765.1" cy="248.8" r="8.352561340201646" fill="#15803d" stroke="#ffffff" stroke-width="2.5057684020604936"/>
+<circle cx="1161" cy="324.4" r="8.936273977858946" fill="#f59e0b" stroke="#ffffff" stroke-width="2.6808821933576836"/>
+<g stroke="#e6e6e6" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.9">
+<path d="M84 222H208" stroke-width="9"/>
+<path d="M94 164H198"/><path d="M94 184H198"/>
+<path d="M104 152V222"/><path d="M188 152V222"/>
+<path d="M98 222V262"/><path d="M194 222V262"/>
+</g>
+<text x="240" y="178" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#e6e6e6" text-anchor="start">BenchFinder</text>
+<text x="244" y="222" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="400" fill="#9a9ca3" text-anchor="start">Find a good place to sit.</text>
+<text x="244" y="262" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#9a9ca3" text-anchor="start">Expo  ·  MapLibre  ·  PostGIS vector tiles  ·  OpenStreetMap</text>
+</svg>
