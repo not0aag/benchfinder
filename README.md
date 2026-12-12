@@ -19,9 +19,11 @@ BenchFinder is a mobile app that maps public benches: where they are, what shape
   <img src="docs/images/pipeline.svg" alt="Data flow: OpenStreetMap through osm-import into osm_features, promoted into bf_benches, then served by bench_tile through an edge function to a MapLibre circle layer" width="100%">
 </p>
 
-- **The map is tiles, not markers.** `bench_tile(z, x, y)` builds a vector tile with `ST_AsMVT`, and an edge function serves it at `/tiles/benches/{z}/{x}/{y}.mvt` with a cache header and no auth. The phone never fetches benches as rows for the map, so it stays fast whether it shows one town or the whole planet. Row queries exist only for the detail sheet, the nearby list and the admin dashboard.
-- **OSM data stays apart.** `osm-import` writes OpenStreetMap features as they are into `osm_features`, which clients can't write to. Benches are then promoted into `bf_benches` with `origin = 'osm'` and a `source_osm_id`, so every row knows whether it carries ODbL provenance and an export can leave those rows out.
-- **Unknown is not false.** Backrest, armrests, lighting and seat count are nullable, and material can be `unknown`. `mapTags` only fills them in when the OSM tag says so plainly. A bench nobody has inspected is different from a bench without a backrest.
+The map is drawn from tiles, not markers. `bench_tile(z, x, y)` builds a vector tile with `ST_AsMVT`, and an edge function serves it at `/tiles/benches/{z}/{x}/{y}.mvt` with a cache header and no auth. The phone never fetches benches as rows for the map, so it stays fast whether it shows one town or the whole planet. Row queries exist only for the detail sheet, the nearby list and the admin dashboard.
+
+OpenStreetMap data stays in its own table. `osm-import` writes OpenStreetMap features as they are into `osm_features`, which clients can't write to. Benches are then promoted into `bf_benches` with `origin = 'osm'` and a `source_osm_id`, so every row knows whether it carries ODbL provenance and an export can leave those rows out.
+
+Unknown is not the same as no. Backrest, armrests, lighting and seat count are nullable, and material can be `unknown`. `mapTags` only fills them in when the OSM tag says so plainly. A bench nobody has inspected is different from a bench without a backrest.
 
 The full reasoning behind each of these calls is in [`BENCHFINDER_ARCHITECTURE.md`](BENCHFINDER_ARCHITECTURE.md).
 
